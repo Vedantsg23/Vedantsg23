@@ -131,6 +131,14 @@ Also worth a look: [Customer Churn Prediction](https://github.com/Vedantsg23/Cus
 
 [See every certificate](https://vedant-gadage.vercel.app/#certifications)
 
+## Away from the keyboard
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/photo-tree-still.webp">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/photo-tree-phone.webp">
+  <img src="assets/photo-tree.webp" width="100%" alt="Photos of me hanging from a glowing blossom tree at night: laughing in the fog, by a lake with a carousel, above a green valley, at a hilltop wall and on an orange mosaic bench.">
+</picture>
+
 ## Let's work together
 
 Have a role, a project or an idea to talk through? Write to me at **[vedantgadage08@gmail.com](mailto:vedantgadage08@gmail.com)** or say hello on **[LinkedIn](https://www.linkedin.com/in/vedant-gadage-082788290)**.
