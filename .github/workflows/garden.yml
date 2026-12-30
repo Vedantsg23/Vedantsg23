@@ -1,0 +1,33 @@
+name: Replant the garden
+
+on:
+  schedule:
+    - cron: "37 20 * * *" # 2:07 am in Pune
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/garden.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: garden
+  cancel-in-progress: true
+
+jobs:
+  garden:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Draw the garden from this year's contributions
+        run: python3 scripts/garden.py "$GITHUB_REPOSITORY_OWNER"
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Save it if it changed
+        run: |
+          git diff --quiet -- assets/garden.svg && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Replant the garden" -- assets/garden.svg
+          git push
