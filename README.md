@@ -23,7 +23,7 @@
 
 ## Hi, I'm Vedant
 
-<img src="assets/3d-me.webp" align="right" width="36%" alt="A 3D version of me, looking around a field of glowing flowers">
+<img src="assets/vedant.webp" align="right" width="34%" alt="Me smiling in a brown sweater, with sunlit trees behind me">
 
 I'm a Computer Engineering student in Pune and a full-stack developer. I build complete, easy-to-use web apps with React, Next.js and Python, and make them smarter with AI and machine learning.
 
