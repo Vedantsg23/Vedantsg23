@@ -9,7 +9,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/intro-phone.svg">
-    <img src="assets/intro.svg" width="100%" alt="I build web apps and make them smarter with AI. Front-End AI Engineering Intern at FlyRank AI. Winner of Bot-a-thon 2026, a worldwide hackathon. Final-year Computer Engineering, CGPA 9.1/10.">
+    <img src="assets/intro.svg" width="100%" alt="I build web apps and make them smarter with AI. Building KAIRO, an online compiler for learners. Winner of Bot-a-thon 2026, a worldwide hackathon. Final-year Computer Engineering, CGPA 9.1/10.">
   </picture>
 </p>
 
@@ -27,9 +27,9 @@
 
 I'm a Computer Engineering student in Pune and a full-stack developer. I build complete, easy-to-use web apps with React, Next.js and Python, and make them smarter with AI and machine learning.
 
-**Now:** Front-End AI Engineering Intern at FlyRank AI
+**Now:** leading a team of four on KAIRO, my final-year project
 
-**Before:** Data Analyst Intern at Bluestock Fintech, and Data Analytics Intern at Codec Technologies
+**Before:** Front-End AI Engineering Intern at FlyRank AI, Data Analyst Intern at Bluestock Fintech, and Data Analytics Intern at Codec Technologies
 
 **Studying:** final year of B.E. Computer Engineering at Dr. D. Y. Patil College of Engineering and Innovation, CGPA 9.1/10
 
