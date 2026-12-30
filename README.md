@@ -7,15 +7,18 @@
 </a>
 
 <p align="center">
-  <img src="assets/intro.svg" width="100%" alt="I build web apps and make them smarter with AI. Front-End AI Engineering Intern at FlyRank AI. Winner of Bot-a-thon 2026, a worldwide hackathon. Final-year Computer Engineering, CGPA 9.1/10.">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/intro-phone.svg">
+    <img src="assets/intro.svg" width="100%" alt="I build web apps and make them smarter with AI. Front-End AI Engineering Intern at FlyRank AI. Winner of Bot-a-thon 2026, a worldwide hackathon. Final-year Computer Engineering, CGPA 9.1/10.">
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://vedant-gadage.vercel.app"><img src="assets/btn-portfolio.svg" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/vedant-gadage-082788290"><img src="assets/btn-linkedin.svg" alt="LinkedIn"></a>
-  <a href="https://leetcode.com/u/vedant000000"><img src="assets/btn-leetcode.svg" alt="LeetCode"></a>
-  <a href="mailto:vedantgadage08@gmail.com"><img src="assets/btn-email.svg" alt="Email"></a>
-  <a href="https://vedant-gadage.vercel.app/assets/Vedant_Gadage_Resume.pdf"><img src="assets/btn-resume.svg" alt="Résumé"></a>
+  <a href="https://vedant-gadage.vercel.app"><img src="assets/btn-portfolio.svg" height="38" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/vedant-gadage-082788290"><img src="assets/btn-linkedin.svg" height="38" alt="LinkedIn"></a>
+  <a href="https://leetcode.com/u/vedant000000"><img src="assets/btn-leetcode.svg" height="38" alt="LeetCode"></a>
+  <a href="mailto:vedantgadage08@gmail.com"><img src="assets/btn-email.svg" height="38" alt="Email"></a>
+  <a href="https://vedant-gadage.vercel.app/assets/Vedant_Gadage_Resume.pdf"><img src="assets/btn-resume.svg" height="38" alt="Résumé"></a>
 </p>
 
 ## Hi, I'm Vedant
