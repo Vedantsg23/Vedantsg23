@@ -29,7 +29,7 @@ I'm a Computer Engineering student in Pune and a full-stack developer. I build c
 
 **Now:** Front-End AI Engineering Intern at FlyRank AI
 
-**Before:** Web Development Intern at Thiranex, and Data Analytics Intern at Codec Technologies
+**Before:** Data Analyst Intern at Bluestock Fintech, and Data Analytics Intern at Codec Technologies
 
 **Studying:** final year of B.E. Computer Engineering at Dr. D. Y. Patil College of Engineering and Innovation, CGPA 9.1/10
 
