@@ -1,20 +1,20 @@
 #!/usr/bin/env python3
-"""Grows assets/garden.svg from public GitHub activity.
+"""Grows garden.svg from public GitHub activity.
 
 Every day with a contribution becomes a flower. More contributions make it
-taller and wider. Runs daily in .github/workflows/garden.yml and needs only
-the Python standard library.
+taller and wider. Runs daily in .github/workflows/garden.yml, which publishes
+the picture on the "garden" branch. Needs only the Python standard library.
 
-    GITHUB_TOKEN=... python scripts/garden.py <login>
-    python scripts/garden.py <login> --data activity.json   # offline
+    GITHUB_TOKEN=... python scripts/garden.py <login> --out garden.svg
+    python scripts/garden.py <login> --out garden.svg --data activity.json   # offline
 """
+import argparse
 import datetime as dt
 import json
 import math
 import os
 import pathlib
 import random
-import sys
 import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -200,13 +200,17 @@ def draw(login, data):
 
 
 def main():
-    login = sys.argv[1]
-    data = json.loads(pathlib.Path(sys.argv[3]).read_text()) if "--data" in sys.argv else fetch(login)
+    args = argparse.ArgumentParser()
+    args.add_argument("login")
+    args.add_argument("--out", type=pathlib.Path, default=pathlib.Path("garden.svg"))
+    args.add_argument("--data", type=pathlib.Path, help="read activity from a file instead of GitHub")
+    args = args.parse_args()
+    data = json.loads(args.data.read_text()) if args.data else fetch(args.login)
     if not data["days"]:
         raise SystemExit("no activity returned, keeping the old garden")
-    out = ROOT / "assets/garden.svg"
-    out.write_text(draw(login, data), encoding="utf-8")
-    print(f"grew {out.name}: {sum(d['count'] for d in data['days'])} contributions, {out.stat().st_size // 1024} KB")
+    args.out.parent.mkdir(parents=True, exist_ok=True)
+    args.out.write_text(draw(args.login, data), encoding="utf-8")
+    print(f"grew {args.out}: {sum(d['count'] for d in data['days'])} contributions, {args.out.stat().st_size // 1024} KB")
 
 
 if __name__ == "__main__":

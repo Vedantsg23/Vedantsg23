@@ -112,7 +112,7 @@ Also worth a look: [Customer Churn Prediction](https://github.com/Vedantsg23/Cus
 
 ## My year on GitHub
 
-<img src="assets/garden.svg" width="100%" alt="My GitHub contributions over the last year, drawn as a garden of glowing flowers. The busier the day, the taller the flower.">
+<img src="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/garden/garden.svg" width="100%" alt="My GitHub contributions over the last year, drawn as a garden of glowing flowers. The busier the day, the taller the flower.">
 
 <sub>The garden replants itself every day from my real activity. <a href="scripts/garden.py">See how it grows.</a></sub>
 
