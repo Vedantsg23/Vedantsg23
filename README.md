@@ -68,6 +68,18 @@ An online compiler for people learning to code. It runs 44 languages and flags m
 
 **[Live site](https://kairo-ai-phi.vercel.app)** &nbsp;&nbsp; **[Code](https://github.com/Vedantsg23/KAIRO-AI-Powered-Coding-Compiling-Learning)**
 
+<a href="https://smog-globe.vercel.app">
+  <img src="assets/project-smog-globe.webp" width="100%" alt="Three snow globes on the same day: Delhi lost in brown smog, Varanasi under a light haze and Srinagar in clear air">
+</a>
+
+### Smog Globe
+
+Tomorrow's air in 40 Indian cities, inside a 3D snow globe you can spin and shake. A model built on 31 million hourly readings forecasts the official AQI three days ahead, and it runs right in the browser. On 17 months it had never seen, it beat guessing "same as today" by 9% for tomorrow and 15% three days out. In Delhi, by 14% and 26%.
+
+<kbd>Python</kbd> <kbd>LightGBM</kbd> <kbd>DuckDB</kbd> <kbd>TypeScript</kbd> <kbd>Next.js</kbd> <kbd>Three.js</kbd> <kbd>GLSL</kbd> <kbd>Blender</kbd>
+
+**[Live site](https://smog-globe.vercel.app)** &nbsp;&nbsp; **[Code](https://github.com/Vedantsg23/smog-globe)**
+
 <table>
   <tr>
     <td width="50%" valign="top">
