@@ -1,0 +1,48 @@
+name: Rebuild the city
+
+on:
+  schedule:
+    - cron: "37 20 * * *" # 2:07 am in Pune
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/city.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: city
+  cancel-in-progress: true
+
+jobs:
+  city:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: scripts/requirements.txt
+      - name: Install Blender
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libgl1 libsm6 libice6 libxext6 libxfixes3 libxi6 libxrender1 libxkbcommon0 > /dev/null
+          pip install -q -r scripts/requirements.txt
+      - name: Build the city from this year's contributions
+        run: python scripts/city.py "$GITHUB_REPOSITORY_OWNER" --out city
+      # Kept on its own branch, so main holds only real work and the
+      # daily rebuild never counts as a contribution.
+      - name: Publish it on the city branch
+        working-directory: city
+        run: |
+          git init -q -b city
+          git config user.name "Vedant Gadage"
+          git config user.email "148630880+Vedantsg23@users.noreply.github.com"
+          git add ./*.webp
+          git commit -q -m "Rebuild the city"
+          git push -q --force "https://x-access-token:$GITHUB_TOKEN@github.com/$GITHUB_REPOSITORY.git" city
