@@ -1,144 +1,221 @@
 <a href="https://vedant-gadage.vercel.app">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/hero-still.webp">
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/hero-phone.webp">
-    <img src="assets/hero.webp" width="100%" alt="Vedant Gadage, Full Stack Developer from Pune, India. My photo on a gold-edged card beside my name in 3D letters, in a night valley of glowing flowers. 1st place, Bot-a-thon 2026.">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme:light)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/banner-phone-day-still.webp">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/banner-phone-night-still.webp">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:light)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/banner-day-still.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/banner-night-still.webp">
+    <source media="(max-width: 600px) and (prefers-color-scheme:light)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/banner-phone-day.webp">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/banner-phone-night.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/banner-night.webp">
+    <img src="assets/banner-day.webp" width="100%" alt="Vedant Gadage, full-stack developer and AI engineer from Pune, India. I am sitting on the bonnet of a car in sunglasses, framed like a window in the wall. Open to internships and graduate roles.">
   </picture>
 </a>
 
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/intro-phone.svg">
-    <img src="assets/intro.svg" width="100%" alt="I build web apps and make them smarter with AI. Building KAIRO, an online compiler for learners. Winner of Bot-a-thon 2026, a worldwide hackathon. Final-year Computer Engineering, CGPA 9.1/10.">
+    <source media="(max-width: 600px) and (prefers-color-scheme:light)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/build-phone-light.svg">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/build-phone-dark.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/build-dark.svg">
+    <img src="assets/build-light.svg" width="100%" alt="I build AI products, full-stack apps, data dashboards and clean interfaces">
   </picture>
 </p>
 
 <p align="center">
   <a href="https://vedant-gadage.vercel.app"><img src="assets/btn-portfolio.svg" height="38" alt="Portfolio"></a>
+  <a href="https://vedant-gadage.vercel.app/assets/Vedant_Gadage_Resume.pdf"><img src="assets/btn-resume.svg" height="38" alt="Résumé"></a>
   <a href="https://www.linkedin.com/in/vedant-gadage-082788290"><img src="assets/btn-linkedin.svg" height="38" alt="LinkedIn"></a>
   <a href="https://leetcode.com/u/vedant000000"><img src="assets/btn-leetcode.svg" height="38" alt="LeetCode"></a>
   <a href="mailto:vedantgadage08@gmail.com"><img src="assets/btn-email.svg" height="38" alt="Email"></a>
-  <a href="https://vedant-gadage.vercel.app/assets/Vedant_Gadage_Resume.pdf"><img src="assets/btn-resume.svg" height="38" alt="Résumé"></a>
 </p>
-
-## Hi, I'm Vedant
 
 <img src="assets/vedant.webp" align="right" width="34%" alt="Me smiling in a brown sweater, with sunlit trees behind me">
 
-I'm a Computer Engineering student in Pune and a full-stack developer. I build complete, easy-to-use web apps with React, Next.js and Python, and make them smarter with AI and machine learning.
+<h3>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/h-about-dark.svg">
+    <img src="assets/h-about-light.svg" width="284" alt="Hi, I'm Vedant">
+  </picture>
+</h3>
 
-**Now:** leading a team of four on KAIRO, my final-year project
+I'm a final-year Computer Engineering student from Pune and a full-stack developer, with three internships behind me. I take web apps from the database to the deployed interface, and add AI where it genuinely helps.
 
-**Before:** Front-End AI Engineering Intern at FlyRank AI, Data Analyst Intern at Bluestock Fintech, and Data Analytics Intern at Codec Technologies
+**Looking for:** internships and graduate roles
 
-**Studying:** final year of B.E. Computer Engineering at Dr. D. Y. Patil College of Engineering and Innovation, CGPA 9.1/10
+**Right now:** leading a team of four on KAIRO, my final-year project
+
+**Studying:** B.E. Computer Engineering at Dr. D. Y. Patil College of Engineering and Innovation, class of 2027, CGPA 9.1/10
 
 **Won:** 1st place at Bot-a-thon 2026, a worldwide hackathon
 
-**Also into:** UI/UX design in Figma, data structures and algorithms, OOP and databases
-
 <br clear="both">
 
-## Things I've built
+<h3>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/h-built-dark.svg">
+    <img src="assets/h-built-light.svg" width="284" alt="Things I've built">
+  </picture>
+</h3>
 
 <a href="https://kairo-ai-phi.vercel.app">
-  <img src="assets/project-kairo.webp" width="100%" alt="KAIRO in 3D letters beside its website: Code. Compile. Learn with KAIRO.">
+  <img src="assets/project-kairo.webp" width="100%" alt="KAIRO in solid 3D letters beside a laptop running the compiler">
 </a>
 
 ### KAIRO
 
-An online compiler for people learning to code. It runs 44 languages with their real toolchains in locked sandboxes and flags slips while you type. Saarthi, its AI guide, explains each error and proposes a fix that a real run then checks. This is my final-year project, and I lead the team of four.
+An online compiler for people learning to code. It runs 44 languages and flags mistakes while you type. Saarthi, its AI guide, explains each error and suggests a fix, and a real run then checks that fix. It's my final-year project, and I lead the team of four.
 
-<kbd>React</kbd> <kbd>TypeScript</kbd> <kbd>FastAPI</kbd> <kbd>Tree-sitter</kbd> <kbd>Docker</kbd> <kbd>Gemini API</kbd> <kbd>Supabase</kbd>
+<kbd>React</kbd> <kbd>TypeScript</kbd> <kbd>Tree-sitter</kbd> <kbd>FastAPI</kbd> <kbd>Docker</kbd> <kbd>Gemini API</kbd> <kbd>Supabase</kbd>
 
 **[Live site](https://kairo-ai-phi.vercel.app)** &nbsp;&nbsp; **[Code](https://github.com/Vedantsg23/KAIRO-AI-Powered-Coding-Compiling-Learning)**
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://caresync-hospital.vercel.app"><img src="assets/project-caresync.webp" width="100%" alt="CareSync Hospital: One hospital. One view of the patient."></a>
+      <a href="https://caresync-hospital.vercel.app"><img src="assets/project-caresync.webp" width="100%" alt="CareSync Hospital open on a laptop: One hospital. One view of the patient."></a>
       <h3>CareSync Hospital</h3>
-      <p>Keeps every patient's notes, lab results, scans and prescriptions on one record, with separate access for 9 roles and referrals from doctor to specialist and back.</p>
-      <p><kbd>Next.js</kbd> <kbd>TypeScript</kbd> <kbd>PostgreSQL</kbd> <kbd>Drizzle ORM</kbd></p>
+      <p>Every note, lab result, scan and prescription on one patient record, with separate access for 9 roles and referrals from doctor to specialist and back.</p>
+      <p><kbd>Next.js</kbd> <kbd>React</kbd> <kbd>TypeScript</kbd> <kbd>PostgreSQL</kbd> <kbd>Drizzle ORM</kbd> <kbd>Tailwind CSS</kbd></p>
       <p><b><a href="https://caresync-hospital.vercel.app">Live site</a></b> &nbsp;&nbsp; <b><a href="https://github.com/Vedantsg23/caresync-hospital">Code</a></b></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://sayless-jet.vercel.app"><img src="assets/project-sayless.webp" width="100%" alt="SayLess: a 3D signer making a V sign. Sign it. Hear it."></a>
+      <a href="https://lyricbridge-ai.vercel.app"><img src="assets/project-lyricbridge.webp" width="100%" alt="LyricBridge AI open on a laptop, with a vinyl record and greetings in many languages"></a>
+      <h3>LyricBridge AI</h3>
+      <p>Drop in a song in any language. It picks up the lyrics inside your browser, translates them for meaning and plays the song with both versions in sync.</p>
+      <p><kbd>Whisper</kbd> <kbd>Transformers.js</kbd> <kbd>WebGPU</kbd> <kbd>Web Audio API</kbd> <kbd>Python</kbd> <kbd>LLMs</kbd></p>
+      <p><b><a href="https://lyricbridge-ai.vercel.app">Live site</a></b> &nbsp;&nbsp; <b><a href="https://github.com/Vedantsg23/lyricbridge-ai">Code</a></b></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://spawn-engine-one.vercel.app"><img src="assets/project-spawnengine.webp" width="100%" alt="SpawnEngine open on a laptop: Describe a game. Watch it spawn."></a>
+      <h3>SpawnEngine</h3>
+      <p>Describe a 3D game in chat. An AI agent writes it, type-checks it, fixes its own errors and hands you a version you can play.</p>
+      <p><kbd>Next.js</kbd> <kbd>TypeScript</kbd> <kbd>Three.js</kbd> <kbd>Daytona</kbd></p>
+      <p><b><a href="https://spawn-engine-one.vercel.app">Live site</a></b> &nbsp;&nbsp; <b><a href="https://github.com/Vedantsg23/Spawn-Engine">Code</a></b></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://sayless-jet.vercel.app"><img src="assets/project-sayless.webp" width="100%" alt="SayLess open on a laptop, with a 3D signer spelling a word"></a>
       <h3>SayLess</h3>
-      <p>Reads sign language through an ordinary webcam, turns it into a sentence and says it out loud. It covers 8 sign languages, and you can teach it new signs in the browser.</p>
-      <p><kbd>JavaScript</kbd> <kbd>MediaPipe</kbd> <kbd>LSTM</kbd> <kbd>Node.js</kbd></p>
+      <p>Reads sign language through an ordinary webcam and says it out loud. It covers 8 sign languages, and you can teach it new signs.</p>
+      <p><kbd>JavaScript</kbd> <kbd>MediaPipe</kbd> <kbd>TensorFlow.js</kbd> <kbd>Three.js</kbd></p>
       <p><b><a href="https://sayless-jet.vercel.app">Live site</a></b> &nbsp;&nbsp; <b><a href="https://github.com/Vedantsg23/SayLess">Code</a></b></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://lyricbridge-ai.vercel.app"><img src="assets/project-lyricbridge.webp" width="100%" alt="LyricBridge: a vinyl record surrounded by greetings in many languages"></a>
-      <h3>LyricBridge AI</h3>
-      <p>Drop in a song in any language. Whisper picks up the lyrics inside your browser, an LLM translates them for what they mean, and the song plays with synced bilingual lyrics.</p>
-      <p><kbd>JavaScript</kbd> <kbd>Whisper</kbd> <kbd>WebGPU</kbd> <kbd>Python</kbd></p>
-      <p><b><a href="https://lyricbridge-ai.vercel.app">Live site</a></b> &nbsp;&nbsp; <b><a href="https://github.com/Vedantsg23/lyricbridge-ai">Code</a></b></p>
+      <a href="https://aura-caster.vercel.app"><img src="assets/project-aura-caster.webp" width="100%" alt="Aura Caster open on a laptop, with an anime fighter mid-technique"></a>
+      <h3>Aura Caster</h3>
+      <p>Make a hand sign and your webcam casts an anime technique. It has 16 signs and 6 modes, including a two-player fight on one webcam.</p>
+      <p><kbd>TypeScript</kbd> <kbd>MediaPipe</kbd> <kbd>Three.js</kbd> <kbd>Rapier</kbd> <kbd>Tailwind CSS</kbd></p>
+      <p><b><a href="https://aura-caster.vercel.app">Live site</a></b> &nbsp;&nbsp; <b><a href="https://github.com/Vedantsg23/Aura-Caster-">Code</a></b></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://healthcare-disease-prediction.vercel.app"><img src="assets/project-medisense.webp" width="100%" alt="MediSense: a blue and white capsule over a heartbeat line"></a>
+      <a href="https://healthcare-disease-prediction.vercel.app"><img src="assets/project-medisense.webp" width="100%" alt="MediSense AI open on a laptop, with a blue and white capsule"></a>
       <h3>MediSense AI</h3>
-      <p>Pick from 132 symptoms and see which of 33 conditions fit best, with medicines, precautions and diet advice, plus an AI health assistant. Made for learning, not for diagnosis.</p>
+      <p>Pick your symptoms and see which conditions fit best, with precautions and diet advice. Made for learning, not for diagnosis.</p>
       <p><kbd>Python</kbd> <kbd>Flask</kbd> <kbd>JavaScript</kbd> <kbd>Claude API</kbd></p>
       <p><b><a href="https://healthcare-disease-prediction.vercel.app">Live site</a></b> &nbsp;&nbsp; <b><a href="https://github.com/Vedantsg23/Healthcare-Disease-Prediction">Code</a></b></p>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://comic-mania.vercel.app"><img src="assets/project-comic-mania.webp" width="100%" alt="Comic Mania: flying through a 3D comic-book city at night"></a>
-      <h3>Comic Mania</h3>
-      <p>Fly through a 3D comic city, then drag, tilt and open the issues in a spatial vault. More than 4,300 comics, manga volumes and novels can be read in full in the browser.</p>
-      <p><kbd>React</kbd> <kbd>Three.js</kbd> <kbd>GSAP</kbd> <kbd>TypeScript</kbd></p>
-      <p><b><a href="https://comic-mania.vercel.app">Live site</a></b> &nbsp;&nbsp; <b><a href="https://github.com/Vedantsg23/comic-mania">Code</a></b></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://aura-caster.vercel.app"><img src="assets/project-aura-caster.webp" width="100%" alt="Aura Caster: an anime hero holding a glowing orb of wind"></a>
-      <h3>Aura Caster</h3>
-      <p>Make a hand sign and your webcam casts an anime technique. Sixteen signs chain into 31 combos, with a 3D world to explore and a two-player arena.</p>
-      <p><kbd>React</kbd> <kbd>TypeScript</kbd> <kbd>MediaPipe</kbd> <kbd>Three.js</kbd></p>
-      <p><b><a href="https://aura-caster.vercel.app">Live site</a></b> &nbsp;&nbsp; <b><a href="https://github.com/Vedantsg23/Aura-Caster-">Code</a></b></p>
-    </td>
-  </tr>
 </table>
 
-Also worth a look: [Customer Churn Prediction](https://github.com/Vedantsg23/Customer-Churn-Prediction), a random forest behind a Streamlit dashboard, and [CyberSentry AI](https://github.com/Vedantsg23/cybersentry), which reads security logs and writes the incident report.
+Also on my GitHub: [Comic Mania](https://github.com/Vedantsg23/comic-mania), a 3D comic city you can fly through, [Customer Churn Prediction](https://github.com/Vedantsg23/Customer-Churn-Prediction), a random forest behind a Streamlit dashboard, and [CyberSentry AI](https://github.com/Vedantsg23/cybersentry), which reads security logs and writes the incident report.
 
-## What I work with
+<h3>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/h-journey-dark.svg">
+    <img src="assets/h-journey-light.svg" width="491" alt="Three internships, one degree">
+  </picture>
+</h3>
 
-<img src="assets/skills.svg" width="100%" alt="A 3D keyboard. Its keys are JavaScript, TypeScript, Python, Java, C++, SQL, HTML, CSS, React, Next.js, Node.js, Flask, FastAPI, Tailwind CSS, PostgreSQL, MySQL, MongoDB, Supabase, Docker, Three.js, scikit-learn, Pandas, NumPy, Jupyter, MediaPipe, Figma, Git, GitHub, VS Code, Postman, Vercel, GitHub Copilot, Cursor and Replit.">
+**Front-End AI Engineering Intern, FlyRank AI**<br>
+Sep – Oct 2026, remote<br>
+Built React components for AI-powered products and connected them to AI services through REST APIs.
 
-## My year on GitHub
+**Data Analyst Intern, Bluestock Fintech**<br>
+Oct – Dec 2026, remote<br>
+Worked with 10 mutual fund datasets of more than 87,000 rows, and the live price history of 6 funds.
 
-<img src="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/garden/garden.svg" width="100%" alt="My GitHub contributions over the last year, drawn as a garden of glowing flowers. The busier the day, the taller the flower.">
+**Data Analytics Intern, Codec Technologies**<br>
+Jan – Feb 2026, remote<br>
+Cleaned business data and trained prediction models with Scikit-learn.
 
-<sub>The garden replants itself every day from my real activity. <a href="scripts/garden.py">See how it grows.</a></sub>
+<h3>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/h-toolbox-dark.svg">
+    <img src="assets/h-toolbox-light.svg" width="373" alt="What I bring to a team">
+  </picture>
+</h3>
 
-## Wins and certificates
+<img src="assets/skills.svg" width="100%" alt="A 3D keyboard whose keys are my skills">
+
+<table>
+  <tr><td><b>Languages</b></td><td>JavaScript, TypeScript, Python, Java, C++, SQL</td></tr>
+  <tr><td><b>Web</b></td><td>HTML, CSS, React, Next.js, Node.js, Flask, Tailwind CSS, REST APIs</td></tr>
+  <tr><td><b>Databases</b></td><td>PostgreSQL, MySQL, MongoDB</td></tr>
+  <tr><td><b>AI&nbsp;and&nbsp;data</b></td><td>Machine learning, generative AI, prompt engineering, data analysis, Pandas, NumPy, Scikit-learn</td></tr>
+  <tr><td><b>Design</b></td><td>Figma, wireframing, prototyping</td></tr>
+  <tr><td><b>Tools</b></td><td>Git, GitHub, VS Code, Postman, Vercel, Jupyter, GitHub Copilot, Cursor, Google Stitch, Replit, Lovable, v0</td></tr>
+</table>
+
+<h3>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/h-year-dark.svg">
+    <img src="assets/h-year-light.svg" width="341" alt="My year on GitHub">
+  </picture>
+</h3>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:light)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/city/day-wide-still.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/city/night-wide-still.webp">
+  <source media="(max-width: 600px) and (prefers-color-scheme:light)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/city/day-phone.webp">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/city/night-phone.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/city/night-wide.webp">
+  <img src="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/city/day-wide.webp" width="100%" alt="A small model city built from my last year on GitHub. Every day is a plot of land, and the more I did that day, the taller its tower.">
+</picture>
+
+<sub>Every tower is a day I worked, and the taller it is, the more I did. The city rebuilds itself every night. <a href="scripts/city.py">See how it's built.</a></sub>
+
+<h3>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/h-wins-dark.svg">
+    <img src="assets/h-wins-light.svg" width="322" alt="Wins and certificates">
+  </picture>
+</h3>
 
 | Win or course | What it was |
 | --- | --- |
 | **1st place, Bot-a-thon 2026** | Worldwide hackathon, May 2026 |
 | **Techathon-2K25** | Project competition at Technocrats-2K25, April 2025 |
-| **Cisco Networking Academy** | Introduction to Cybersecurity, Networking Basics |
-| **AWS Training & Certification** | Foundations of Prompt Engineering |
-| **IBM SkillsBuild** | Getting Started with Artificial Intelligence ([verify](https://www.credly.com/badges/b9c6102e-bf27-4c9d-a33f-51c22f9b4f97)) |
-| **AICTE, Edunet Foundation and Shell** | Green Skills & Artificial Intelligence |
-| **Codec Technologies** | Data Analytics Training |
-| **Infosys Springboard** | Automatic Street Light |
+| **Cisco Networking Academy** | Introduction to Cybersecurity, September 2026, and Networking Basics, February 2026 |
+| **AWS Training & Certification** | Foundations of Prompt Engineering, August 2026 |
+| **AICTE, Edunet Foundation and Shell** | Green Skills & Artificial Intelligence, February 2026 |
+| **AICTE** | Data Analytics Internship Program |
+| **Codec Technologies** | Data Analytics Training, February 2026 |
+| **IBM SkillsBuild** | Getting Started with Artificial Intelligence, July 2025 ([verify](https://www.credly.com/badges/b9c6102e-bf27-4c9d-a33f-51c22f9b4f97)) |
+| **Infosys Springboard** | Automatic Street Light, March 2025 |
 
 [See every certificate](https://vedant-gadage.vercel.app/#certifications)
 
-## Away from the keyboard
+<h3>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/h-life-dark.svg">
+    <img src="assets/h-life-light.svg" width="422" alt="Away from the keyboard">
+  </picture>
+</h3>
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/photo-tree-still.webp">
+  <source media="(max-width: 600px) and (prefers-color-scheme:light)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/photo-tree-phone.webp">
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/photo-tree-phone.webp">
-  <img src="assets/photo-tree.webp" width="100%" alt="Photos of me hanging from a glowing blossom tree at night: laughing in the fog, by a lake with a carousel, above a green valley, at a hilltop wall and on an orange mosaic bench.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/photo-tree.webp">
+  <img src="assets/photo-tree.webp" width="100%" alt="Photos of me hanging from a glowing blossom tree at night">
 </picture>
 
-## Let's work together
+<h3>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/h-contact-dark.svg">
+    <img src="assets/h-contact-light.svg" width="465" alt="Let's build something great.">
+  </picture>
+</h3>
 
 Have a role, a project or an idea to talk through? Write to me at **[vedantgadage08@gmail.com](mailto:vedantgadage08@gmail.com)** or say hello on **[LinkedIn](https://www.linkedin.com/in/vedant-gadage-082788290)**.
