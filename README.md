@@ -80,6 +80,18 @@ Tomorrow's air in 40 Indian cities, inside a 3D snow globe you can spin and shak
 
 **[Live site](https://smog-globe.vercel.app)** &nbsp;&nbsp; **[Code](https://github.com/Vedantsg23/smog-globe)**
 
+<a href="https://rozmarra-museum.vercel.app">
+  <img src="assets/project-rozmarra.webp" width="100%" alt="A walk along a painted wall: a steel tiffin opens, a pressure cooker whistles, a wooden top spins, clay lamps light up and an old radio glows">
+</a>
+
+### Rozmarra
+
+A small 3D museum of everyday Indian things that you may touch. Open the tiffin, wait for the pressure cooker to whistle, throw the lattu, light the diyas and tune a valve radio, all along one wall from early morning to lights out. There are no 3D models, photos or recordings in it. Code draws everything and makes every sound.
+
+<kbd>TypeScript</kbd> <kbd>Three.js</kbd> <kbd>GLSL</kbd> <kbd>Web Audio API</kbd> <kbd>Vite</kbd>
+
+**[Live site](https://rozmarra-museum.vercel.app)** &nbsp;&nbsp; **[Code](https://github.com/Vedantsg23/rozmarra)**
+
 <table>
   <tr>
     <td width="50%" valign="top">
