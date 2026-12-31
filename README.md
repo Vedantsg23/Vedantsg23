@@ -212,10 +212,12 @@ Cleaned business data and trained prediction models with Scikit-learn.
 </h3>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme:light)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/photo-tree-phone.webp">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/photo-tree-phone.webp">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/photo-tree.webp">
-  <img src="assets/photo-tree.webp" width="100%" alt="Photos of me hanging from a glowing blossom tree at night">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:light)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/prints-day-still.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/prints-night-still.webp">
+  <source media="(max-width: 600px) and (prefers-color-scheme:light)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/prints-phone-day.webp">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/prints-phone-night.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/prints-night.webp">
+  <img src="assets/prints-day.webp" width="100%" alt="Photos of me clipped to a wire: laughing in the fog, on an orange mosaic bench, by a lake with a carousel, at a hilltop wall and above a green valley.">
 </picture>
 
 <h3>
