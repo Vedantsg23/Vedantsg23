@@ -74,7 +74,7 @@ An online compiler for people learning to code. It runs 44 languages and flags m
 
 ### Smog Globe
 
-Tomorrow's air in 40 Indian cities, inside a 3D snow globe you can spin and shake. A model built on 31 million hourly readings forecasts the official AQI three days ahead, and it runs right in the browser. On 17 months it had never seen, it beat guessing "same as today" by 9% for tomorrow and 15% three days out. In Delhi, by 14% and 26%.
+Tomorrow's air in 40 Indian cities, inside a 3D snow globe you can spin and shake. Every evening a model built on 31 million hourly readings reads the day's official AQI and forecasts the next three days. On 17 months it had never seen, it beat guessing "same as today" by 9% for tomorrow and 15% three days out. In Delhi, by 15% and 26%.
 
 <kbd>Python</kbd> <kbd>LightGBM</kbd> <kbd>DuckDB</kbd> <kbd>TypeScript</kbd> <kbd>Next.js</kbd> <kbd>Three.js</kbd> <kbd>GLSL</kbd> <kbd>Blender</kbd>
 
