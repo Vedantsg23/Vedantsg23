@@ -28,14 +28,14 @@
   <a href="mailto:vedantgadage08@gmail.com"><img src="assets/btn-email.svg" height="38" alt="Email"></a>
 </p>
 
-<img src="assets/vedant.webp" align="right" width="34%" alt="Me smiling in a brown sweater, with sunlit trees behind me">
-
 <h3>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/h-about-dark.svg">
     <img src="assets/h-about-light.svg" width="284" alt="Hi, I'm Vedant">
   </picture>
 </h3>
+
+<img src="assets/vedant.webp" align="right" width="34%" alt="Me smiling in a brown sweater, with sunlit trees behind me">
 
 I'm a final-year Computer Engineering student from Pune and a full-stack developer, with three internships behind me. I take web apps from the database to the deployed interface, and add AI where it genuinely helps.
 
@@ -147,7 +147,14 @@ Cleaned business data and trained prediction models with Scikit-learn.
   </picture>
 </h3>
 
-<img src="assets/skills.svg" width="100%" alt="A 3D keyboard whose keys are my skills">
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:light)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/keys-day-still.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/keys-night-still.webp">
+  <source media="(max-width: 600px) and (prefers-color-scheme:light)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/keys-phone-day.webp">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/keys-phone-night.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/keys-night.webp">
+  <img src="assets/keys-day.webp" width="100%" alt="A mechanical keyboard whose keys are my skills, pressing themselves one after another">
+</picture>
 
 <table>
   <tr><td><b>Languages</b></td><td>JavaScript, TypeScript, Python, Java, C++, SQL</td></tr>
