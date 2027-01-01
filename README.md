@@ -80,6 +80,30 @@ Tomorrow's air in 40 Indian cities, inside a 3D snow globe you can spin and shak
 
 **[Live site](https://smog-globe.vercel.app)** &nbsp;&nbsp; **[Code](https://github.com/Vedantsg23/smog-globe)**
 
+<a href="https://tehalni.vercel.app">
+  <img src="assets/project-tehalni.webp" width="100%" alt="Sunrise over a sea of cloud with hill forts standing out of it. The view flies from Rajgad to Torna and on to Sinhagad, where a fire is lit at night and other forts answer">
+</a>
+
+### Tehalni
+
+Twelve hill forts near Pune in real 3D terrain, and which of them can see each other. The heights come from NASA. Fly from fort to fort along their lines of sight, wait for the sea of cloud at sunrise, or light a fire at night and watch the other forts answer. Everything you see is drawn by 40 KB of code, with no 3D library.
+
+<kbd>TypeScript</kbd> <kbd>WebGL 2</kbd> <kbd>GLSL</kbd> <kbd>Python</kbd> <kbd>NumPy</kbd> <kbd>NASA SRTM data</kbd> <kbd>Vite</kbd>
+
+**[Live site](https://tehalni.vercel.app)** &nbsp;&nbsp; **[Code](https://github.com/Vedantsg23/tehalni)**
+
+<a href="https://kalpurze.vercel.app">
+  <img src="assets/project-kalpurze.webp" width="100%" alt="A steel watch with Hindi numerals comes apart on a green mat, from the strap down to the last screw">
+</a>
+
+### Kalpurze
+
+A mechanical watch that shows your time and comes apart as you scroll. It isn't an animation of a watch: the gears, the springs and the tick are worked out the way a real movement works. Slow a single tick down sixty times, pick up any of its 62 parts, or put it all back together.
+
+<kbd>TypeScript</kbd> <kbd>Three.js</kbd> <kbd>GLSL</kbd> <kbd>Web Audio API</kbd> <kbd>Vite</kbd>
+
+**[Live site](https://kalpurze.vercel.app)** &nbsp;&nbsp; **[Code](https://github.com/Vedantsg23/kalpurze)**
+
 <a href="https://rozmarra-museum.vercel.app">
   <img src="assets/project-rozmarra.webp" width="100%" alt="A walk along a painted wall: a steel tiffin opens, a pressure cooker whistles, a wooden top spins, clay lamps light up and an old radio glows">
 </a>
