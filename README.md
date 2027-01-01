@@ -1,13 +1,13 @@
 <a href="https://vedant-gadage.vercel.app">
   <picture>
-    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme:light)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/banner-phone-day-still.webp">
-    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/banner-phone-night-still.webp">
-    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:light)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/banner-day-still.webp">
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/banner-night-still.webp">
-    <source media="(max-width: 600px) and (prefers-color-scheme:light)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/banner-phone-day.webp">
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/banner-phone-night.webp">
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/banner-night.webp">
-    <img src="assets/banner-day.webp" width="100%" alt="Vedant Gadage, full-stack developer and AI engineer from Pune, India. I am sitting on the bonnet of a car in sunglasses, framed like a window in the wall. Open to internships and graduate roles.">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme:light)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/banner-phone-day-still.webp?v=portrait">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/banner-phone-night-still.webp?v=portrait">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:light)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/banner-day-still.webp?v=portrait">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/banner-night-still.webp?v=portrait">
+    <source media="(max-width: 600px) and (prefers-color-scheme:light)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/banner-phone-day.webp?v=portrait">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/banner-phone-night.webp?v=portrait">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vedantsg23/Vedantsg23/main/assets/banner-night.webp?v=portrait">
+    <img src="assets/banner-day.webp?v=portrait" width="100%" alt="Vedant Gadage, full-stack developer and AI engineer from Pune, India. My portrait in a white shirt, framed like a window in the wall, with my head rising over its top edge. Open to internships and graduate roles.">
   </picture>
 </a>
 
