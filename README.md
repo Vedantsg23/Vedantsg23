@@ -68,6 +68,18 @@ An online compiler for people learning to code. It runs 44 languages and flags m
 
 **[Live site](https://kairo-ai-phi.vercel.app)** &nbsp;&nbsp; **[Code](https://github.com/Vedantsg23/KAIRO-AI-Powered-Coding-Compiling-Learning)**
 
+<a href="https://trychaos.vercel.app">
+  <img src="assets/project-chaos.webp" width="100%" alt="Sparks swirl around and become the word ChaOS. Then somebody writes sums and a shopping list, the answers appear by themselves, and pulling the sun back rewinds it all">
+</a>
+
+### ChaOS
+
+An operating system for people who have never used a computer, with its own kernel. There are no files, no windows, no double-click and no Save. You write with light on a page, and small helper programs answer. Pull the plug in the middle of a word, and everything is there when the power comes back. Try it in the browser, or start its disk image in QEMU.
+
+<kbd>C</kbd> <kbd>x86 assembly</kbd> <kbd>TypeScript</kbd> <kbd>Three.js</kbd> <kbd>WebAssembly</kbd> <kbd>QEMU</kbd>
+
+**[Live site](https://trychaos.vercel.app)** &nbsp;&nbsp; **[Code](https://github.com/Vedantsg23/ChaOS)**
+
 <a href="https://smog-globe.vercel.app">
   <img src="assets/project-smog-globe.webp" width="100%" alt="Three snow globes on the same day: Delhi lost in brown smog, Varanasi under a light haze and Srinagar in clear air">
 </a>
